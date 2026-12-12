@@ -23,9 +23,9 @@ _Preprints_
 
 Rudman, S.M., Faber-Hammond, J.J., Sherman, R.E., **Shahmohamadloo, R.S.**, MacMillan, H.A., Jeyasingh, P.D., Schmidt, P.S. (2026). Ecology stoichiometry and life history theory, not the identity of genomic variants, predict rapid adaptation. [doi: 10.1101/2025.11.11.687836](https://doi.org/10.1101/2025.11.11.687836)
 
-**Shahmohamadloo, R.S.**, Gabidulin, A.R.†, Andrews, E.R.†,  Rudman, S.M. (2026). Microbiome evolution plays a secondary role in host rapid adaptation. [doi: 10.1101/2025.06.27.661976](https://doi.org/10.1101/2025.06.27.661976)
-
 _Peer-reviewed_
+
+**Shahmohamadloo, R.S.**, Gabidulin, A.R.†, Andrews, E.R.†,  Rudman, S.M. (2026). Rapid adaptation via host standing genetic variation, not microbiome-mediated evolution. _Evolution_, qpag215. [doi: 10.1101/2025.06.27.661976](https://doi.org/10.1093/evolut/qpag215)
 
 Prileson, E.G., Campagnari, B., Ruotsalainen, B.†, **Shahmohamadloo, R.S.**, Zetina, C.†, Rudman, S.R. (2026). Insecticide resistance evolution and assisted gene flow interact to shape the evolution of plasticity. _Proc. R. Soc. B._, 293(2082): 20262085. [doi: 10.1098/rspb.2026.2085](https://doi.org/10.1098/rspb.2026.2085) [(PDF)](/files/2026_PROCRSOCB_Prileson et al.pdf)
 <br>**Media coverage:** [WSU Insider](https://news.wsu.edu/press-release/2026/12/03/study-species-can-evolve-environmental-flexibility-with-implications-for-ag-conservation/)
